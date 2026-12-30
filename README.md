@@ -6,6 +6,15 @@ A command-line word-guessing game written in Python. Pick a category, read the h
 
 I'm a beginner, and I created this game to practise Python basics such as loops, conditions, lists and dictionaries. Suggestions and feedback are welcome!
 
+## Contributors
+SONAKSHI SINGH
+
+Developed Hangman game with category-based word selection, random word generation, helpful hints, interactive guessing, ASCII hangman visuals, and win/loss tracking.
+
+ADITI SHARMA
+
+Added difficulty levels, an additional hint system, persistent score tracking, and improved input validation.
+
 ## Features
 
 - Four categories: Movies, Technology, Sports and Places
